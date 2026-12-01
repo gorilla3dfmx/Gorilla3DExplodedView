@@ -328,6 +328,7 @@
                 <Source>
                     <Source Name="MainSource">ExplodedView.dpr</Source>
                 </Source>
+				<WelcomePageFile Path="README.md"/>
                 <Excluded_Packages>
                     <Excluded_Packages Name="$(BDSBIN)\dcloffice2k290.bpl">Microsoft Office 2000 Beispiele für gekapselte Komponenten für Automatisierungsserver</Excluded_Packages>
                     <Excluded_Packages Name="$(BDSBIN)\dclofficexp290.bpl">Microsoft Office XP Beispiele für gekapselte Komponenten für Automation Server</Excluded_Packages>
